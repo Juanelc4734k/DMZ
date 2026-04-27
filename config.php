@@ -1,4 +1,4 @@
-<?php
+﻿<?php
 // Vulnerable: Database credentials exposed
 define('DB_HOST', 'localhost');
 define('DB_USER', 'root');
