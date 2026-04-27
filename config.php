@@ -1,8 +1,8 @@
 <?php
 // Vulnerable: Database credentials exposed
 define('DB_HOST', 'localhost');
-define('DB_USER', 'quantum_user');
-define('DB_PASS', 'Qu4ntum2024!');
+define('DB_USER', 'root');
+define('DB_PASS', '');
 define('DB_NAME', 'quantum_core');
 
 // Vulnerable: No prepared statements
